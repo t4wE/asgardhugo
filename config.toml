@@ -1,4 +1,5 @@
-paginate = 40
+[pagination]
+  pagerSize = 40
 defaultContentLanguage = 'en'
 showLanguageSelector = true
 defaultContentLanguageInSubdir = false
